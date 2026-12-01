@@ -23,3 +23,9 @@ diffusion connectome
 long time point of ohase 1 and phase 2 -> t1 and diffusion, you can do tractography for single shell (usually for multi but it can be done for single shell)
 
 Future proejct idea: computing MIND and diffusion connectome from berkeley T7 dataset. 
+
+
+Steps: 
+- Calculate the structural similarity between cortical areas with T1, morphometric features from greymatter
+- Then calculate the probability of tractography between the areas. 
+-> Similarity * Probability (potentially correlated)
