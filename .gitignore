@@ -1,3 +1,12 @@
+data/
+.vscode
+DS_store
+*.ipynb
+*.pt
+model_save/
+
+
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
