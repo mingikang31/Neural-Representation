@@ -1,7 +1,6 @@
 data/
 .vscode
 DS_store
-*.ipynb
 *.pt
 model_save/
 __pycache__/
